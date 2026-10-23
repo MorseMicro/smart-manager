@@ -7,8 +7,6 @@
 
 #include <stdint.h>
 
-/* @MORSE_INTERNAL_NOT_PACKAGED_STOP */
-
 /* These are included in linux/types.h through nl80211.h and are missing elsewhere */
 #if !defined(__linux__) && !defined(__CYGWIN__)
 typedef uint16_t __le16;
