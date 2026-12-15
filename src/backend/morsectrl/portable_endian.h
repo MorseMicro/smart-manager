@@ -17,13 +17,7 @@ typedef uint64_t __le64;
 typedef uint64_t __be64;
 #endif
 
-/* @MORSE_INTERNAL_NOT_PACKAGED_START */
-#ifndef __CHECKER__        /* Sparse is running */
-/* @MORSE_INTERNAL_NOT_PACKAGED_STOP */
 #define __force
-/* @MORSE_INTERNAL_NOT_PACKAGED_START */
-#endif
-/* @MORSE_INTERNAL_NOT_PACKAGED_STOP */
 #define __sle16 __le16
 #define __sle32 __le32
 #define __sle64 __le64
